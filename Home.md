@@ -17,7 +17,7 @@ A Progressive Web App is a web application that combines the best features of we
 This PWA is built using:
 - **Lit**: A lightweight library for building fast, efficient web components
 - **TypeScript**: For type-safe development
-- **OVON Protocol**: For voice interaction and real-time communication
+- **[OVON Protocol](https://github.com/open-voice-interoperability)**: For potentially having multiple voice interaction simultaneously
 - **NLIP Protocol**: For natural language processing and AI interactions
 
 ## Key Features
