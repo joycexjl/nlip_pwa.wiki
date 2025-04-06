@@ -4,6 +4,8 @@ The NLIP (Natural Language Interface Protocol) PWA consists of three main compon
 2. NLIP Backend Communication (network.ts)
 3. Frontend UI Components (page-home.ts and page-chat.ts)
 
+![](https://image.pipzza.pw/1743913840299.png)
+
 ## 1. OVON Server Implementation ([server/index.ts](https://github.com/joycexjl/nlip_pwa/blob/main/server/index.ts))
 
 ### 1.1 OVON Assistant Manifest
